@@ -1,0 +1,4 @@
+
+ken,manager,123
+
+sh,cashier,123

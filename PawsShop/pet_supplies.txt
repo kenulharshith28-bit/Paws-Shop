@@ -1,0 +1,11 @@
+1,Dog,Dog food,15.00
+2,Cat,Cat food,12.50
+3,Dog,Dog treats,5.00
+4,Cat,Cat treats,4.50
+5,Dog,Dog collar,10.00
+6,Cat,Cat litter,7.00
+7,Dog,Dog leash,8.50
+8,Cat,Cat toy,3.00
+10,Dog,cokie,1200.0
+12,Dog,cookie,1500.00
+11,Dog,Meet,950.00
